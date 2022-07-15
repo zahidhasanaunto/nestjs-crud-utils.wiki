@@ -1,10 +1,9 @@
 ## Description
 
-[**nestjs-crud-utils**](https://www.npmjs.com/package/nestjs-crud-utils) - core package which provides `@Crud()` controller decorator for endpoints generation, global configuration, validation, helper decorators.
+[**nestjs-crud-utils**](https://www.npmjs.com/package/nestjs-crud-utils) - package provides `@Crud()` controller decorator for endpoints generation, global configuration, validation, helper decorators.
 
 ## Table of Contents
 
-- [Install](#install)
 - [Getting started](#getting-started)
 - [API endpoints](#api-endpoints)
 - [Swagger](swagger)
@@ -24,12 +23,6 @@
 - [Routes override](#routes-override)
 - [Adding routes](#adding-routes)
 - [Additional decorators](#additional-decorators)
-
-## Install
-
-```shell
-npm i nestjs-crud-utils class-transformer class-validator @nestjs/typeorm typeorm
-```
 
 ## Getting started
 
